@@ -112,6 +112,13 @@
   <item drawableIgnore="true" component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay30}" drawable="themed_icon_calendar_30" name="KashCal" />
   <item drawableIgnore="true" component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay31}" drawable="themed_icon_calendar_31" name="KashCal" />
   <!-- Lawnicons -->
+  <item component="ComponentInfo{com.krafton.bgmilite/com.epicgames.ue4.SplashActivity}" drawable="bgmi_air" name="BGMI Air" />
+  <item component="ComponentInfo{ai.chessvision.scanner/ai.chessvision.scanner.MainActivity}" drawable="chessvision" name="Chessvision.ai" />
+  <item component="ComponentInfo{com.garena.game.ffi/com.dts.freefireth.FFMainActivity}" drawable="free_fire_india" name="Free Fire India" />
+  <item component="ComponentInfo{com.motorola.touchshare/com.motorola.touchshare.quick.app.QuickDropLauncherActivityAlias}" drawable="quick_drop" name="Quick Drop" />
+  <item component="ComponentInfo{io.github.juanluci.starling/io.github.juanluci.starling.StarlingActivity}" drawable="starling_mc" name="Starling" />
+  <item component="ComponentInfo{volumebooster.sound.loud.speaker.booster/volumebooster.sound.loud.speaker.booster.splash.SplashActivity}" drawable="xbooster_volume_booster" name="XBooster - Volume Booster" />
+  <item component="ComponentInfo{in.swiggy.android.toing/in.swiggy.android.HomeIcon}" drawable="toing" name="toing" />
   <item component="ComponentInfo{com.applicaster.il.ch1/com.redgalaxyportal.MainActivity}" drawable="kan_box" name=" כאן ~~ Kan BOX" />
   <item component="ComponentInfo{fonts.mono.oneui_2_0/fonts.mono.oneui_2_0.MonoInstallerActivity}" drawable="mono" name="#mono" />
   <item component="ComponentInfo{fonts.mono.oneui_2_0/fonts.mono.oneui_2_0.MainActivity}" drawable="mono" name="#mono" />

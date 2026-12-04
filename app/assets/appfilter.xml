@@ -113,6 +113,7 @@
   <item drawableIgnore="true" component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay31}" drawable="themed_icon_calendar_31" name="KashCal" />
   <!-- Lawnicons -->
   <item component="ComponentInfo{com.fastexpansion.gogo/com.gxgx.daqiandy.ui.splash.SplashActivity}" drawable="castle_movie" name="Castle" />
+  <item component="ComponentInfo{com.buge.files/com.buge.files.MainActivity}" drawable="buge_files" name="Buge Files" />
   <item component="ComponentInfo{org.chromium.webapk.a6d7663c0b9c339d5_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="dmplay" name="DmPlay" />
   <item component="ComponentInfo{com.ezi.pic.collage.template.story.maker/com.pirates.story.collage.ui.MainActivity}" drawable="ezi_story_collage" name="EZI: Story Collage &amp; Easy Post" />
   <item component="ComponentInfo{net.ashmeet.hyperlauncher/com.ashmeet.hyperlauncher.activity.TestStorageActivity}" drawable="hyper_launcher" name="Hyper Launcher" />

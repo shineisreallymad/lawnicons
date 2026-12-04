@@ -114,7 +114,7 @@
   <!-- Lawnicons -->
   <item component="ComponentInfo{com.fastexpansion.gogo/com.gxgx.daqiandy.ui.splash.SplashActivity}" drawable="castle-movie" name="Castle" />
   <item component="ComponentInfo{org.chromium.webapk.a6d7663c0b9c339d5_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="dmplay" name="DmPlay" />
-  <item component="ComponentInfo{com.ezi.pic.collage.template.story.maker/com.pirates.story.collage.ui.MainActivity}" drawable="ezi_story_collage" name="EZI: Story Collage & Easy Post" />
+  <item component="ComponentInfo{com.ezi.pic.collage.template.story.maker/com.pirates.story.collage.ui.MainActivity}" drawable="ezi_story_collage" name="EZI: Story Collage &amp; Easy Post" />
   <item component="ComponentInfo{net.ashmeet.hyperlauncher/com.ashmeet.hyperlauncher.activity.TestStorageActivity}" drawable="hyper_launcher" name="Hyper Launcher" />
   <item component="ComponentInfo{in.gov.kvs.samvaad/in.gov.kvs.samvaad.MainActivity}" drawable="kvs_samvaad" name="KVS Samvaad" />
   <item component="ComponentInfo{org.chromium.webapk.a43623d05c5733cc6_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="maanwin" name="maanwin" />

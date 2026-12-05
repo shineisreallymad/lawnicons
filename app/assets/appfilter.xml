@@ -112,6 +112,25 @@
   <item drawableIgnore="true" component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay30}" drawable="themed_icon_calendar_30" name="KashCal" />
   <item drawableIgnore="true" component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay31}" drawable="themed_icon_calendar_31" name="KashCal" />
   <!-- Lawnicons -->
+  <item component="ComponentInfo{com.fastexpansion.gogo/com.gxgx.daqiandy.ui.splash.SplashActivity}" drawable="castle_movie" name="Castle" />
+  <item component="ComponentInfo{com.buge.files/com.buge.files.MainActivity}" drawable="buge_files" name="Buge Files" />
+  <item component="ComponentInfo{org.chromium.webapk.a6d7663c0b9c339d5_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="dmplay" name="DmPlay" />
+  <item component="ComponentInfo{com.ezi.pic.collage.template.story.maker/com.pirates.story.collage.ui.MainActivity}" drawable="ezi_story_collage" name="EZI: Story Collage &amp; Easy Post" />
+  <item component="ComponentInfo{net.ashmeet.hyperlauncher/com.ashmeet.hyperlauncher.activity.TestStorageActivity}" drawable="hyper_launcher" name="Hyper Launcher" />
+  <item component="ComponentInfo{in.gov.kvs.samvaad/in.gov.kvs.samvaad.MainActivity}" drawable="kvs_samvaad" name="KVS Samvaad" />
+  <item component="ComponentInfo{org.chromium.webapk.a43623d05c5733cc6_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="maanwin" name="maanwin" />
+  <item component="ComponentInfo{com.companyname.mvpapp/crc642681d5338eeac3ca.MainActivity}" drawable="mvpapp" name="MVPApp" />
+  <item component="ComponentInfo{com.booster.gfxpro/com.booster.gfx.Izinler}" drawable="white_444_booster" name="WHITE 444 BOOSTER" />
+  <item component="ComponentInfo{com.dexi.xa7game/com.dexi.xa7game.FirstActivity}" drawable="xa7" name="XA7" />
+  <item component="ComponentInfo{com.mizan.a2/com.mizan.a2.mltDehrEwmjoy}" drawable="baahubali_ka_baap" name="ʙᴀᴀʜᴜʙᴀʟɪ ᴋᴀ ʙᴀᴀᴘ" />
+  <item component="ComponentInfo{cobos.svgviewer/cobos.svgviewer.mainView.views.MainActivity}" drawable="svg_viewer" name="SVG Viewer" />
+  <item component="ComponentInfo{com.krafton.bgmilite/com.epicgames.ue4.SplashActivity}" drawable="bgmi_air" name="BGMI Air" />
+  <item component="ComponentInfo{ai.chessvision.scanner/ai.chessvision.scanner.MainActivity}" drawable="chessvision" name="Chessvision.ai" />
+  <item component="ComponentInfo{com.garena.game.ffi/com.dts.freefireth.FFMainActivity}" drawable="free_fire_india" name="Free Fire India" />
+  <item component="ComponentInfo{com.motorola.touchshare/com.motorola.touchshare.quick.app.QuickDropLauncherActivityAlias}" drawable="quick_drop" name="Quick Drop" />
+  <item component="ComponentInfo{io.github.juanluci.starling/io.github.juanluci.starling.StarlingActivity}" drawable="starling_mc" name="Starling" />
+  <item component="ComponentInfo{volumebooster.sound.loud.speaker.booster/volumebooster.sound.loud.speaker.booster.splash.SplashActivity}" drawable="xbooster_volume_booster" name="XBooster - Volume Booster" />
+  <item component="ComponentInfo{in.swiggy.android.toing/in.swiggy.android.HomeIcon}" drawable="toing" name="toing" />
   <item component="ComponentInfo{com.applicaster.il.ch1/com.redgalaxyportal.MainActivity}" drawable="kan_box" name=" כאן ~~ Kan BOX" />
   <item component="ComponentInfo{fonts.mono.oneui_2_0/fonts.mono.oneui_2_0.MonoInstallerActivity}" drawable="mono" name="#mono" />
   <item component="ComponentInfo{fonts.mono.oneui_2_0/fonts.mono.oneui_2_0.MainActivity}" drawable="mono" name="#mono" />

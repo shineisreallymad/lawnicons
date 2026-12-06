@@ -86,12 +86,12 @@ object SvgFilesProcessor {
             val targetFile = XmlUtil.getFileWithExtension(vectorTargetPath)
             val fileOutputStream = FileOutputStream(targetFile)
             Svg2Vector.parseSvgToXml(svgSource, fileOutputStream)
-            val fg = "@color/primaryForeground"
+            val iconColor = colorForIcon(svgSource.fileName.toString())
             val bg = "@color/primaryBackground"
             try {
-                updateXmlPath(targetFile, "android:strokeColor", fg)
-                updateXmlPath(targetFile, "android:fillColor", fg)
-                updateRootElement(targetFile, "android:tint", fg)
+                updateXmlPath(targetFile, "android:strokeColor", iconColor)
+                updateXmlPath(targetFile, "android:fillColor", iconColor)
+                removeRootTint(targetFile)
             } catch (e: DocumentException) {
                 throw RuntimeException(e)
             }
@@ -119,19 +119,43 @@ object SvgFilesProcessor {
             .addAttribute("android:drawable", bgColor)
         root.addElement("foreground").addElement("layer-list").addElement("item")
             .addElement("inset")
-            .addAttribute("android:inset", "32%")
-            .addAttribute(
-                "android:drawable",
-                "@drawable/" + FilenameUtils.getBaseName(foregroundXml),
-            )
-        root.addElement("monochrome").addElement("layer-list").addElement("item")
-            .addElement("inset")
-            .addAttribute("android:inset", "28%")
+            .addAttribute("android:inset", "18%")
             .addAttribute(
                 "android:drawable",
                 "@drawable/" + FilenameUtils.getBaseName(foregroundXml),
             )
         XmlUtil.writeDocumentToFile(document, "$resPath$drawableName.xml")
+    }
+
+
+    // Lawnicons SVGs are monochrome source artwork. Apply a recognizable brand
+    // colour by icon filename while keeping the SVG paths and geometry intact.
+    // Unknown icons use a neutral light glyph instead of receiving a random colour.
+    private fun colorForIcon(fileName: String): String {
+        val name = fileName.lowercase().substringBeforeLast(".")
+        val brandColors = mapOf(
+            "facebook" to "#1877F2", "messenger" to "#168AFF", "whatsapp" to "#25D366",
+            "instagram" to "#E4405F", "youtube" to "#FF0033", "youtube_music" to "#FF0033",
+            "tiktok" to "#00F2EA", "reddit" to "#FF4500", "discord" to "#5865F2",
+            "telegram" to "#26A5E4", "spotify" to "#1DB954", "pinterest" to "#E60023",
+            "snapchat" to "#FFFC00", "x" to "#FFFFFF", "twitter" to "#1D9BF0",
+            "threads" to "#FFFFFF", "twitch" to "#9146FF", "netflix" to "#E50914",
+            "prime_video" to "#00A8E1", "amazon" to "#FF9900", "play_store" to "#34A853",
+            "chrome" to "#4285F4", "gmail" to "#EA4335", "google_photos" to "#34A853",
+            "google" to "#4285F4", "brave" to "#FB542B", "phone" to "#25D366",
+            "camera" to "#FFFFFF", "spotify" to "#1DB954", "soundcloud" to "#FF5500"
+        )
+        val match = brandColors.entries.firstOrNull { (key, _) ->
+            name == key || name.contains(key)
+        }
+        return match?.value ?: "#F2F2F2"
+    }
+
+    private fun removeRootTint(xmlPath: String) {
+        val document = XmlUtil.getDocument(xmlPath)
+        val tint = document.rootElement.attribute("tint")
+        if (tint != null) document.rootElement.remove(tint)
+        XmlUtil.writeDocumentToFile(document, xmlPath)
     }
 
     private fun updateRootElement(xmlPath: String, key: String, value: String) {

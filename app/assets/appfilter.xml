@@ -112,6 +112,7 @@
   <item drawableIgnore="true" component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay30}" drawable="themed_icon_calendar_30" name="KashCal" />
   <item drawableIgnore="true" component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay31}" drawable="themed_icon_calendar_31" name="KashCal" />
   <!-- Lawnicons -->
+  <item component="ComponentInfo{com.zercle.circle/com.zercle.circle.MainActivity}" drawable="circle_it" name="Circle" />
   <item component="ComponentInfo{com.fastexpansion.gogo/com.gxgx.daqiandy.ui.splash.SplashActivity}" drawable="castle_movie" name="Castle" />
   <item component="ComponentInfo{com.buge.files/com.buge.files.MainActivity}" drawable="buge_files" name="Buge Files" />
   <item component="ComponentInfo{org.chromium.webapk.a6d7663c0b9c339d5_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="dmplay" name="DmPlay" />
